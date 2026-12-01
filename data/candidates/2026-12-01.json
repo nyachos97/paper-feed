@@ -1,0 +1,395 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T18:05:14+09:00",
+ "searchFrom": "2026-11-21",
+ "sources": {
+  "openalex": {
+   "ok": 33,
+   "fail": 0
+  },
+  "crossref": {
+   "ok": 0,
+   "fail": 0
+  },
+  "unpaywall": {
+   "ok": 0,
+   "fail": 0
+  }
+ },
+ "count": 0,
+ "papers": [],
+ "others": [
+  {
+   "doi": "10.1039/d6qm00947f",
+   "titleEn": "Optimization strategies for self-assembled monolayers in high-performance inverted perovskite solar cells",
+   "journal": "Materials Chemistry Frontiers",
+   "pubDate": "2027-01-01",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1073/pnas.2622549123",
+   "titleEn": "Design of ionic self-assembled monolayers suppressing proton release to mitigate proton-based degradation of perovskite solar cells",
+   "journal": "Proceedings of the National Academy of Sciences",
+   "pubDate": "2026-11-25",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1021/acsmaterialslett.6c00952",
+   "titleEn": "Thermally Regulated Aggregation of Mixed Self-Assembled Monolayers for Efficient Inverted Perovskite Solar Cells",
+   "journal": "ACS Materials Letters",
+   "pubDate": "2026-11-25",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1073/pnas.2622549123/-/dcsupplemental",
+   "titleEn": "Design of ionic self-assembled monolayers suppressing proton release to mitigate proton-based degradation of perovskite solar cells",
+   "journal": "Infoscience (Ecole Polytechnique Fédérale de Lausanne)",
+   "pubDate": "2026-11-25",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1016/j.mssp.2026.111432",
+   "titleEn": "Dual-sided buried-interface regulation by potassium 4-aminobenzoate for efficient and stable NiOx-based inverted perovskite solar cells",
+   "journal": "Materials Science in Semiconductor Processing",
+   "pubDate": "2026-11-28",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1016/j.surfin.2026.111374",
+   "titleEn": "Synthesis of faceted PbS colloidal quantum dots with short-chain ligands toward self-assembly of crystallographically aligned superlattices",
+   "journal": "Surfaces and Interfaces",
+   "pubDate": "2026-11-23",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1002/cssc.71260",
+   "titleEn": "Homogeneous Interface Regulation of Boron Nitride Quantum Dots/Carbon Nitride for Efficient Photocatalytic Production of H 2 O 2",
+   "journal": "ChemSusChem",
+   "pubDate": "2026-11-25",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1016/j.nxmate.2026.104087",
+   "titleEn": "CdSe quantum dot-based photoelectrochemical and electrochemiluminescent biosensors: Structure-property relationships, signal mechanisms and analytical applications",
+   "journal": "Next Materials",
+   "pubDate": "2026-11-23",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.3390/nano16231540",
+   "titleEn": "Quantum-Dot Light-Emitting Diodes Toward Manufacturable Displays",
+   "journal": "Nanomaterials",
+   "pubDate": "2026-11-26",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1039/d6nr03307e",
+   "titleEn": "Interfacial hydrogen bonding and quantum confinement synergistically control triplet-energy-transfer-mediated photocatalysis by perovskite nanocrystals",
+   "journal": "Nanoscale",
+   "pubDate": "2026-11-26",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.26599/nr.2026.94909363",
+   "titleEn": "UV-induced anatase TiO 2 matrix stabilizes CsPbBr 3 nanocrystals and modifies interfacial charge-transfer behavior",
+   "journal": "Nano Research",
+   "pubDate": "2026-11-25",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1007/s00604-026-08551-0",
+   "titleEn": "Bimodal optical nanosensor based on upconversion fluorescence resonance energy transfer and gold nanoparticle interactions for sensitive colorimetric and fluorometric detection of ractopamine in pork",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-11-30",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s10570-026-07335-2",
+   "titleEn": "AgNPs immobilized on TEMPO-oxidized cellulose nanocrystals for colorimetric Hg2+ detection with Fe3+ interference suppression",
+   "journal": "Cellulose",
+   "pubDate": "2026-11-29",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1002/anse.70156",
+   "titleEn": "Hollow CeO 2 Nanomaterials With Rich Oxygen Vacancies and Its Light-Excited Oxidase Mechanism for Colorimetric Pharmaceutical Detection",
+   "journal": "Analysis & Sensing",
+   "pubDate": "2026-11-28",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08594-3",
+   "titleEn": "Lanthanide-doped PdCoZnNi nanozymes with enhanced peroxidase-like activity for ultrasensitive colorimetric detection of thiram",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-11-27",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.microc.2026.120423",
+   "titleEn": "Rapid colorimetric detection for chlorpyrifos residues based on bimetallic two-dimensional nanocomposites combined with acetylcholinesterase",
+   "journal": "Microchemical Journal",
+   "pubDate": "2026-11-26",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.jece.2026.126048",
+   "titleEn": "From gas response to deployment-ready measurement: A five-stage framework for NH3/H2S sensing in humid biogas",
+   "journal": "Journal of environmental chemical engineering",
+   "pubDate": "2026-11-25",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1007/s12010-026-05970-w",
+   "titleEn": "Ultrasensitive Detection of Phospholipase C Using a Smartphone-Readable Paper Sensor Enabled by Ultrafast ATRP Signal Amplification",
+   "journal": "Applied Biochemistry and Biotechnology",
+   "pubDate": "2026-11-25",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s11468-026-03537-3",
+   "titleEn": "Dual-mode Colorimetric Detection of Creatinine Using DTPA-modified Silver Nanoparticles: Experimental Validation and Computational Analysis",
+   "journal": "Plasmonics",
+   "pubDate": "2026-11-24",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.microc.2026.120415",
+   "titleEn": "Smartphone-integrated cerium-cobalt-metal organic framework incorporated molybdenum disulfide nanocomposite hydrogel film with enhanced peroxidase-mimicking activity for colorimetric detection of amoxicillin",
+   "journal": "Microchemical Journal",
+   "pubDate": "2026-11-24",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.microc.2026.120400",
+   "titleEn": "Smartphone-based colorimetric sensor for dual-readout detection of catechol using Pt-embedded CeO2 nanozymes",
+   "journal": "Microchemical Journal",
+   "pubDate": "2026-11-24",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1039/d6dt01936f",
+   "titleEn": "Ferrocenylimidazole-based multiresponsive chemosensors for Al 3+, Fe 3+, Cr 3+, Cu 2+ and HSO 4 -: fluorescence, colorimetric, and electrochemical detection",
+   "journal": "Dalton Transactions",
+   "pubDate": "2026-11-23",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.talanta.2026.131014",
+   "titleEn": "Dual-mode paper-based aptasensor integrated with smartphone readout for visual detection of aflatoxin B1",
+   "journal": "Talanta",
+   "pubDate": "2026-11-23",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s11696-026-06090-9",
+   "titleEn": "Enhanced ligand impregnation for metal ion complexation-a viable strategy for designing economical colorimetric sensing platform for Pb²⁺ detection",
+   "journal": "Chemical Papers",
+   "pubDate": "2026-11-23",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.microc.2026.120389",
+   "titleEn": "Colorimetric paper-based biosensor for phenol index determination in industrial wastewater via layer-by-layer assembly of chitosan oligosaccharide and alginate",
+   "journal": "Microchemical Journal",
+   "pubDate": "2026-11-23",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.3390/molecules31234263",
+   "titleEn": "Metal-Tuned Oxidase-Like Activity of Curcumin Complexes for Colorimetric Detection of Cysteine",
+   "journal": "Molecules",
+   "pubDate": "2026-11-23",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.5281/zenodo.24459846",
+   "titleEn": "Development of smartphone based intelligent food freshness detection system using natural plant pigments and adaptive colour analysis",
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "pubDate": "2026-11-23",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08549-8",
+   "titleEn": "Dual-mode electrochemiluminescence-colorimetric biosensor based on CuSySe1-y luminophore for sensitive detection of CA19-9",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-11-23",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08582-7",
+   "titleEn": "Manganese dioxide-gold nanoparticle synergistic platform for sensitive colorimetric detection of creatinine in clinical samples",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-11-21",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1038/s41538-026-01238-z",
+   "titleEn": "Enhancing the colorimetric sensitivity of chitosan-based indicator films using rare earth metal-anthocyanin complexes for tracking lamb freshness",
+   "journal": "npj Science of Food",
+   "pubDate": "2026-11-25",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.talanta.2026.131024",
+   "titleEn": "Smartphone-assisted portable paper sensing of phenolic pollutants based on bimetallic CuCe-MOF nanozymes",
+   "journal": "Talanta",
+   "pubDate": "2026-11-24",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.talanta.2026.130960",
+   "titleEn": "A novel dual-responsive fluorescent probe for discriminative detection and imaging of ONOO- and Cu2+/H2S and its portable applications",
+   "journal": "Talanta",
+   "pubDate": "2026-11-23",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1021/acs.jchemed.6c00486",
+   "titleEn": "Smartphone-Assisted Digital Image Colorimetry for the Determination of Iron Content in Spinach for High School Students",
+   "journal": "Journal of Chemical Education",
+   "pubDate": "2026-11-23",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.3390/mi17121357",
+   "titleEn": "Smartphone-Controlled Point-of-Care Testing Platform Integrating FTA Card-Based Sample Preparation and Colorimetric LAMP for Pathogen Detection",
+   "journal": "Micromachines",
+   "pubDate": "2026-11-23",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.3390/molecules31234241",
+   "titleEn": "Nanozyme-Based Colorimetric Sensing of Hexavalent Chromium with Advances in Material Design and Practical Detection",
+   "journal": "Molecules",
+   "pubDate": "2026-11-21",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.3390/chemosensors14120265",
+   "titleEn": "Atomic-Scale Insights into Toxic Gas Adsorption and Sensing on Ti- and V-Doped Twin T-Graphene",
+   "journal": "Chemosensors",
+   "pubDate": "2026-11-27",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.3390/molecules31234330",
+   "titleEn": "Nanomaterial-Based Sensors for the Detection of Hazardous Contaminants: Recognition, Signal Amplification, and Real-Sample Analysis",
+   "journal": "Molecules",
+   "pubDate": "2026-11-26",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.9734/jmsrr/2026/v9i4540",
+   "titleEn": "Enhanced Gas Sensing Characteristics of GO-NiO Nanocomposites toward Toxic and Reducing Gases",
+   "journal": "Journal of Materials Science Research and Reviews",
+   "pubDate": "2026-11-25",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08589-0",
+   "titleEn": "Competitive displacement fluorescence biosensor based on aptamer-peptide conjugates for dual-target detection of Pb2+ and Cd2+ in rice",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-11-28",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1002/masy.70577",
+   "titleEn": "Eco-Fluorescent Carbon Quantum Dots for Advanced Metal Ion Detectors",
+   "journal": "Macromolecular Symposia",
+   "pubDate": "2026-11-28",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1007/s00216-026-06930-3",
+   "titleEn": "Construction of a carboxyl- and amino-rich UiO-66-Glu interface for the simultaneous electrochemical detection of Cd2+ and Pb2+",
+   "journal": "Analytical and Bioanalytical Chemistry",
+   "pubDate": "2026-11-28",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.5281/zenodo.24536872",
+   "titleEn": "Eco-friendly green synthesis of CeO2-ZnO nanocomposites: Application towards photocatalytic activity and electrochemical detection of heavy metals in water",
+   "journal": "INTERNATIONAL JOURNAL OF ADVANCED SCIENTIFIC AND TECHNICAL RESEARCH",
+   "pubDate": "2026-11-25",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.35580/sainsmat152137662026",
+   "titleEn": "DEVELOPMENT OF REDUCED GRAPHENE OXIDE (rGO)-MODIFIED ELECTRODES FOR ELECTROCHEMICAL DETECTION OF LEAD (Pb2+)",
+   "journal": "Sainsmat Jurnal Ilmiah Ilmu Pengetahuan Alam",
+   "pubDate": "2026-11-23",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1016/j.jwpe.2026.111273",
+   "titleEn": "Dual-linker MOF@IL composite: A smart flexible electrochemical sensing platform for Pb2+ and Hg2+ ions detection in various water systems",
+   "journal": "Journal of Water Process Engineering",
+   "pubDate": "2026-11-23",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1016/j.talanta.2026.131017",
+   "titleEn": "Synergistic integration of flower-like CoZn-ZIF with CB/MWCNTs electrochemical sensor for trace-level simultaneous detection of Cd2+ and Pb2+",
+   "journal": "Talanta",
+   "pubDate": "2026-11-22",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1016/j.microc.2026.120407",
+   "titleEn": "Bi-doped tubular carbon nitride photoanode for trace Pb2+ self-powered sensing based on H2O2 photoelectrochemical cell",
+   "journal": "Microchemical Journal",
+   "pubDate": "2026-11-21",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1007/s11664-026-13347-2",
+   "titleEn": "MoSe2@Polyaniline Nanocomposites for Highly Sensitive Room-Temperature Ammonia Gas Sensing",
+   "journal": "Journal of Electronic Materials",
+   "pubDate": "2026-11-27",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1016/j.nxmate.2026.104093",
+   "titleEn": "Performance evaluation of deep learning-driven volatile organic compound sensor",
+   "journal": "Next Materials",
+   "pubDate": "2026-11-27",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1007/s11356-026-38426-z",
+   "titleEn": "An exploratory assessment of BTEX and formaldehyde pollution in the Rouiba-Reghaia Industrial Zone, Algeria: sources, spatial distribution, and health implications",
+   "journal": "Environmental Science and Pollution Research",
+   "pubDate": "2026-11-27",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1016/j.jallcom.2026.192682",
+   "titleEn": "Engineered Co3O4/ZnO p-n heterojunctions via programmed precipitation for VOC sensing",
+   "journal": "Journal of Alloys and Compounds",
+   "pubDate": "2026-11-24",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.22214/ijraset.2026.85694",
+   "titleEn": "Surface Passivated Carbon Dots as Sensors for monocrotophos-an Organophosphate Pesticide",
+   "journal": "International Journal for Research in Applied Science and Engineering Technology",
+   "pubDate": "2026-11-30",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.5829/ije.2027.40.01a.16",
+   "titleEn": "Optimization of Process Parameters in a Newly Developed UV-Curing 3D Printing System for Printed (UV Resin/HA Particle) Composites",
+   "journal": "International Journal of Engineering",
+   "pubDate": "2027-01-01",
+   "topic": "광가교 전반"
+  },
+  {
+   "doi": "10.1016/j.porgcoat.2026.110778",
+   "titleEn": "UV-curable coatings: Materials, mechanisms, challenges, and market trends-from market research to industrial implementation",
+   "journal": "Progress in Organic Coatings",
+   "pubDate": "2026-11-25",
+   "topic": "광가교 전반"
+  }
+ ],
+ "note": "papers=설정 저널 소속 후보(관련도 사전 판정만 한 상태), others=설정 밖 저널(제목 일치만). 최종 선별·요약은 Claude 예약 작업이 합니다."
+}
