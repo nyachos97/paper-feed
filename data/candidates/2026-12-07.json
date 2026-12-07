@@ -1,0 +1,886 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T10:28:44+09:00",
+ "searchFrom": "2026-11-27",
+ "sources": {
+  "openalex": {
+   "ok": 33,
+   "fail": 0
+  },
+  "crossref": {
+   "ok": 0,
+   "fail": 0
+  },
+  "unpaywall": {
+   "ok": 8,
+   "fail": 0
+  }
+ },
+ "count": 12,
+ "papers": [
+  {
+   "doi": "10.1002/adma.76003",
+   "url": "https://doi.org/10.1002/adma.76003",
+   "titleEn": "Coordination-Activated Molecular-to-Interface Transduction in Metalloporphyrinic COF/TiO 2 Nanotubes for Selective Nerve Agent Simulant Sensing",
+   "journal": "Advanced Materials",
+   "journalAbbr": "Adv. Mater.",
+   "tier": 1,
+   "pubDate": "2026-12-04",
+   "year": "2026",
+   "authors": [
+    "Yue Zhang",
+    "Jilong Zheng",
+    "Yahui Cai",
+    "Chenxi Zhao",
+    "Wei Ji",
+    "Jin Niu",
+    "Zhida Gao",
+    "Yan‐Yan Song",
+    "Xiaona Li"
+   ],
+   "corrAuthor": "Xiaona Li",
+   "corrConfirmed": true,
+   "abstract": "Selective and low-power detection of organophosphorus vapors remains challenging because their weak room-temperature reactivity and interference from volatile organic compounds limit conventional chemiresistive sensing. Here, metalloporphyrinic covalent organic framework/TiO2 nanotube heterostructures are developed as coordination-activated platforms that convert molecular phosphoryl recognition into amplified interfacial electronic signals. A pyridine-linked porphyrinic COF is grown in situ on vertically aligned TiO2 nanotube arrays and post-metalated with Co, Cu, Zn, or Ni to construct metal-center-tunable sensing interfaces. Co-PyPor/TiO2NTs exhibits the strongest room-temperature response toward dimethyl methylphosphonate (DMMP), achieving 194% at 100 ppm, an experimentally detectable concentration of 20 ppb, and a theoretical detection limit of 16.80 ppb. Spectroscopic analyses and DFT calculations reveal that DMMP coordinates with the Co center through its phosphoryl oxygen, inducing Co─O orbital coupling, charge redistribution, and local electronic perturbation within the Co-N4 node. This perturbation is converted into a resistance response through charge-transport modulation in the COF/TiO2 heterostructure. Metal-center comparison shows that efficient sensing requires balanced adsorption strength, interaction distance, charge transfer, orbital coupling, and interfacial electronic structure. This work establishes a coordination-activated molecular-to-interface design principle for selective, low-power organophosphorus chemiresistors.",
+   "pdfUrl": "",
+   "oaStatus": "closed",
+   "topic": "유해물질 검출 센서",
+   "topicScores": {
+    "유해물질 검출 센서": 6
+   },
+   "queryTopics": [
+    "유해물질 검출 센서"
+   ],
+   "score": 6,
+   "autoPdf": true,
+   "filename": "Xiaona Li, Adv. Mater., 2026, Coordination-Activated Molecular-to-Interface Transduction in Metalloporphyrinic COF TiO 2 Nanotubes for Selective Nerve Agent Simulant Sensing",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1021/jacs.6c16281",
+   "url": "https://doi.org/10.1021/jacs.6c16281",
+   "titleEn": "Resolving Hidden Molecular Orientation and Order in Macroscopically Similar Carbazole Monolayers for Perovskite Solar Cells",
+   "journal": "Journal of the American Chemical Society",
+   "journalAbbr": "J. Am. Chem. Soc.",
+   "tier": 1,
+   "pubDate": "2026-12-04",
+   "year": "2026",
+   "authors": [
+    "Saunak Das",
+    "José J. Jerónimo-Rendon",
+    "Somayeh Gholipour",
+    "Yuhang Liu",
+    "Shun Tokuda",
+    "Rebecca Gröninger",
+    "Andika Asyuda",
+    "Goutam Paul",
+    "Stefan A. L. Weber",
+    "Benjamin Philipp Fingerhut",
+    "Michael Zharnikov",
+    "Bettina Valeska Lotsch",
+    "Michael Saliba"
+   ],
+   "corrAuthor": "Michael Saliba",
+   "corrConfirmed": true,
+   "abstract": "Self-assembled monolayers (SAMs) based on carbazole phosphonic acids (PACz) are key hole-selective interlayers and paved the way for inverted perovskite solar cells (PSCs) to become today's dominant architecture. However, their molecular orientation and structural order at device-relevant buried interfaces remain poorly understood. Here, we directly probe the orientation and vertical organization of PACz-based SAMs on indium-doped tin oxide (ITO) by combining synchrotron-based high-resolution X-ray photoelectron spectroscopy with angular-dependent near-edge X-ray absorption fine structure spectroscopy. By varying the preparation conditions while keeping the SAM-forming molecule unchanged, we found that SAMs with comparable thickness, surface coverage, wettability, and anchoring modes can still exhibit substantially different carbazole tilt angles and degrees of molecular order. Molecular dynamics simulations, together with density functional theory simulations support the spectroscopic analysis by identifying energetically favored adsorption geometries consistent with the observed molecular tilt angles. The combination of the surface-sensitive techniques employed here allows us to capture these subtle differences, which have not been addressed in the literature for carbazole-based SAMs, until now. When implemented in inverted PSCs, the more ordered immersion-derived SAMs enhance device performance, reaching power conversion efficiencies up to 22.9% (stabilized at 22.5%). These gains are driven primarily by improvements in short-circuit current density and fill factor, whereas average work function shifts do not translate into large changes in open-circuit voltage. Our results demonstrate that macroscopically similar SAMs can still differ substantially in molecular orientation and vertical order, and that these otherwise hidden structural differences govern interfacial charge extraction in operating devices.",
+   "pdfUrl": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c16281/69382081/jacs.6c16281.pdf",
+   "oaStatus": "hybrid",
+   "topic": "페로브스카이트 SAM",
+   "topicScores": {
+    "페로브스카이트 SAM": 5
+   },
+   "queryTopics": [
+    "페로브스카이트 SAM"
+   ],
+   "score": 5,
+   "autoPdf": true,
+   "filename": "Michael Saliba, J. Am. Chem. Soc., 2026, Resolving Hidden Molecular Orientation and Order in Macroscopically Similar Carbazole Monolayers for Perovskite Solar Cells",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/anie.4790968",
+   "url": "https://doi.org/10.1002/anie.4790968",
+   "titleEn": "Regulating Wide-Bandgap Perovskite Crystallization at the Buried Interface via Retarded Two-Dimensional Phase Transition",
+   "journal": "Angewandte Chemie International Edition",
+   "journalAbbr": "Angew. Chem. Int. Ed.",
+   "tier": 1,
+   "pubDate": "2026-12-03",
+   "year": "2026",
+   "authors": [
+    "Huiyang Ye",
+    "Jiwei Li",
+    "Haotian Jia",
+    "Xuemei Yao",
+    "Zhipeng Lu",
+    "Haibin Chen",
+    "Changjiu Sun",
+    "Tingwei He"
+   ],
+   "corrAuthor": "Tingwei He",
+   "corrConfirmed": true,
+   "abstract": "The residual lead iodide (PbI2) at the buried interface restricts the high-performance wide-bandgap (WBG) perovskite and tandem photovoltaics. Conventional two-dimensional (2D) perovskite phases form on film surfaces via top-down crystallization, which cannot eliminate buried PbI2 residues. Herein, we propose a strategy to slow the crystallization kinetics of 2D perovskites by anchoring a ternary intermediate phase at the substrate side to thoroughly consume interfacial PbI2. Guided by density functional theory calculations, we construct a ternary lead halide intermediate anchored at the bottom via self-assembled monolayer interactions, even when the top three-dimensional perovskite fully crystallizes during the spin-coating stage. During thermal annealing, glycine hydrochloride evaporation triggers full conversion of the bottom intermediate into 2D perovskite and removal of PbI2 residuals. The bottom-located 2D perovskite suppresses interfacial carrier recombination and accelerates efficient charge extraction. The resulting 1.75 eV WBG perovskite solar cell (PSC) achieves a champion power conversion efficiency (PCE) of 22.17% (certified 21.73%), representing the highest reported value for PSCs with bandgaps exceeding 1.74 eV. Benefiting from the stabilized buried heterointerfaces, unencapsulated WBG PSCs retain 92% of their initial PCE after 1500 h of continuous maximum power point tracking under the standard ISOS-L-1 aging protocol.",
+   "pdfUrl": "",
+   "oaStatus": "closed",
+   "topic": "페로브스카이트 SAM",
+   "topicScores": {
+    "페로브스카이트 SAM": 3
+   },
+   "queryTopics": [
+    "페로브스카이트 SAM"
+   ],
+   "score": 3,
+   "autoPdf": true,
+   "filename": "Tingwei He, Angew. Chem. Int. Ed., 2026, Regulating Wide-Bandgap Perovskite Crystallization at the Buried Interface via Retarded Two-Dimensional Phase Transition",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/anie-26-25861",
+   "url": "https://doi.org/10.1002/anie-26-25861",
+   "titleEn": "Beyond Passivation: Photoactive Ligand-Mediated Trap Filling for Stable and Highly Luminescent CsPbI 3 Nanocrystals",
+   "journal": "Angewandte Chemie International Edition",
+   "journalAbbr": "Angew. Chem. Int. Ed.",
+   "tier": 1,
+   "pubDate": "2026-12-03",
+   "year": "2026",
+   "authors": [
+    "Chaoying Zhu",
+    "Ming Yuan",
+    "Nan Hou",
+    "Xi Chen",
+    "周振宇",
+    "Yuyi Liang",
+    "Chaoguang Ye",
+    "Chaoguang Ye",
+    "Wei Zhou",
+    "Jingwei Sun",
+    "Xiaofang Jiang",
+    "Guofu Zhou",
+    "Lakshminarayana Polavarapu",
+    "Xiaowen Hu"
+   ],
+   "corrAuthor": "Xiaowen Hu",
+   "corrConfirmed": true,
+   "abstract": "Lead halide perovskite nanocrystal (PNC)-based optoelectronics have achieved remarkable progress, yet defect-related carrier losses continue to limit their luminescence performance and colloidal stability, particularly under intense photoexcitation or high-density carrier injection. Here, we report photoactive Hemin-functionalized CsPbI3 PNCs, in which carboxylate-Pb2+ surface coordination provides chemical defect passivation, while photoinduced electron transfer from Hemin to perovskite enables trap-state filling. Wavelength-dependent transient absorption spectroscopy reveals a Hemin&+-associated signal and a long-lived trap-associated response persisting beyond 7 ns, supporting the involvement of ligand-to-perovskite electron transfer in carrier relaxation. Consequently, the Hemin-modified PNCs exhibit an approximately 24-fold reduction in the nonradiative recombination rate, accompanied by enhanced photoluminescence efficiency and stability. These findings demonstrate the potential of photoactive ligand engineering to suppress defect-mediated carrier losses, offering a promising approach toward efficient and stable perovskite emitters.",
+   "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anie-26-25861",
+   "oaStatus": "hybrid",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 3,
+    "유해물질 검출 센서": 1
+   },
+   "queryTopics": [
+    "CQD 리간드"
+   ],
+   "score": 3,
+   "autoPdf": true,
+   "filename": "Xiaowen Hu, Angew. Chem. Int. Ed., 2026, Beyond Passivation Photoactive Ligand-Mediated Trap Filling for Stable and Highly Luminescent CsPbI 3 Nanocrystals",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/ange-26-25861",
+   "url": "https://doi.org/10.1002/ange-26-25861",
+   "titleEn": "Beyond Passivation: Photoactive Ligand-Mediated Trap Filling for Stable and Highly Luminescent CsPbI 3 Nanocrystals",
+   "journal": "Angewandte Chemie International Edition",
+   "journalAbbr": "Angew. Chem. Int. Ed.",
+   "tier": 1,
+   "pubDate": "2026-12-04",
+   "year": "2026",
+   "authors": [
+    "Chaoying Zhu",
+    "Ming Yuan",
+    "Nan Hou",
+    "Xi Chen",
+    "周振宇",
+    "Yuyi Liang",
+    "Chaoguang Ye",
+    "Chaoguang Ye",
+    "Wei Zhou",
+    "Jingwei Sun",
+    "Xiaofang Jiang",
+    "Guofu Zhou",
+    "Lakshminarayana Polavarapu",
+    "Xiaowen Hu"
+   ],
+   "corrAuthor": "Xiaowen Hu (추정)",
+   "corrConfirmed": false,
+   "abstract": "Lead halide perovskite nanocrystal (PNC)‐based optoelectronics have achieved remarkable progress, yet defect‐related carrier losses continue to limit their luminescence performance and colloidal stability, particularly under intense photoexcitation or high‐density carrier injection. Here, we report photoactive Hemin‐functionalized CsPbI 3 PNCs, in which carboxylate‐Pb 2+ surface coordination provides chemical defect passivation, while photoinduced electron transfer from Hemin to perovskite enables trap‐state filling. Wavelength‐dependent transient absorption spectroscopy reveals a Hemin &+ ‐associated signal and a long‐lived trap‐associated response persisting beyond 7 ns, supporting the involvement of ligand‐to‐perovskite electron transfer in carrier relaxation. Consequently, the Hemin‐modified PNCs exhibit an approximately 24‐fold reduction in the nonradiative recombination rate, accompanied by enhanced photoluminescence efficiency and stability. These findings demonstrate the potential of photoactive ligand engineering to suppress defect‐mediated carrier losses, offering a promising approach toward efficient and stable perovskite emitters.",
+   "pdfUrl": "",
+   "oaStatus": "hybrid",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 3
+   },
+   "queryTopics": [
+    "CQD 리간드"
+   ],
+   "score": 3,
+   "autoPdf": true,
+   "filename": "Xiaowen Hu, Angew. Chem. Int. Ed., 2026, Beyond Passivation Photoactive Ligand-Mediated Trap Filling for Stable and Highly Luminescent CsPbI 3 Nanocrystals",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/anie.9643054",
+   "url": "https://doi.org/10.1002/anie.9643054",
+   "titleEn": "Homochiral-Induced Cleavable Metal-Organic Framework Films for Switchable Circularly Polarized Luminescence",
+   "journal": "Angewandte Chemie International Edition",
+   "journalAbbr": "Angew. Chem. Int. Ed.",
+   "tier": 1,
+   "pubDate": "2026-12-03",
+   "year": "2026",
+   "authors": [
+    "Cheng‐Jun Zhang",
+    "Li‐Mei Chang",
+    "Zhi‐Gang Gu",
+    "Jian Zhang"
+   ],
+   "corrAuthor": "Zhi‐Gang Gu",
+   "corrConfirmed": true,
+   "abstract": "The development of cleavable metal-organic framework (MOF) films featuring circularly polarized luminescence (CPL) switching is highly desirable for advanced optics yet remains a formidable challenge. Here, we employ a cleavable dianthracene dicarboxylate (DAC) ligand, generated via [4 + 4] photocycloaddition and reversibly dissociable under thermal or photoirradiation, to coordinate with Cd2 + in different solvent systems. This yields a series of cleavable Cd-MOFs with tunable architectures: 1D chain CAS‑17, 2D layered CAS‑18, and 3D network CAS‑19. Notably, the 3D porous CAS‑19 is successfully grown as a highly [010]‑oriented thin film through liquid‑phase epitaxial layer‑by‑layer assembly. The as‑prepared CAS‑19 film exhibits reversible photopatterning, allowing erasable yellow‑to‑blue fluorescence switching via UV writing and thermal erasing. Upon heating from 120°C to 160°C, it shows a continuous blue‑to‑green emission redshift, attributable to thermally driven retro‑[4 + 4] cycloaddition of anthracene dimers. Moreover, chiral induction with cyclohexanediamine endows the film with intense thermally tunable CPL, which can be constructed as an anti‑counterfeiting platform featuring R/S binary encoding and time‑dependent Morse‑code‑readable storage. This work provides the first demonstration of cleavable MOF films with photo/thermo responsiveness and homochiral‑induced switchable CPL, opening new prospects for optical security and information encryption.",
+   "pdfUrl": "",
+   "oaStatus": "closed",
+   "topic": "광가교 리간드",
+   "topicScores": {
+    "광가교 리간드": 1
+   },
+   "queryTopics": [
+    "광가교 리간드"
+   ],
+   "score": 1,
+   "autoPdf": false,
+   "filename": "Zhi‐Gang Gu, Angew. Chem. Int. Ed., 2026, Homochiral-Induced Cleavable Metal-Organic Framework Films for Switchable Circularly Polarized Luminescence",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/adfm.80114",
+   "url": "https://doi.org/10.1002/adfm.80114",
+   "titleEn": "Crosslinker Dimensionality as a Molecular Design Principle for Efficient Photocrosslinking of Conjugated Polymer Semiconductors",
+   "journal": "Advanced Functional Materials",
+   "journalAbbr": "Adv. Funct. Mater.",
+   "tier": 2,
+   "pubDate": "2026-12-05",
+   "year": "2026",
+   "authors": [
+    "Deyuan Chai",
+    "Qian Zhang",
+    "Yanyan Fu",
+    "Xiaotao Zhang",
+    "Wenping Hu"
+   ],
+   "corrAuthor": "Wenping Hu",
+   "corrConfirmed": true,
+   "abstract": "Photocrosslinking renders conjugated polymer semiconductors solvent‐resistant and directly photopatternable, yet how crosslinker dimensionality governs network formation remains underexplored. Using tetrazole‐functionalized PTZP‐TVT as a model semiconductor, we establish crosslinker dimensionality as a molecular design principle by comparing two tetra‐alkyne crosslinkers with identical alkyne functionality but distinct geometries: quasi‐coplanar 4YCFP and pseudo‐tetrahedral 4YCFDP. This three‐dimensional architecture may improve reactive‐site accessibility and facilitate multidirectional network formation. At 1 wt.% loading, PTZP‐TVT:4YCFDP films achieve high post‐rinsing absorbance retention at 15 mJ cm −2, whereas PTZP‐TVT:4YCFP films require 900 mJ cm −2 for comparable retention, representing a 60‐fold reduction in the required UV dose. At the same loading and 300 mJ cm −2 exposure, the crosslink density achieved with 4YCFDP is 26.9 times that achieved with 4YCFP. The 4YCFDP ‐crosslinked films enable high‐fidelity photopatterning and sequential multilayer processing. Photopatterned 6 × 6 OFET arrays retain 96% of the mobility of pristine devices while providing effective electrical isolation. These devices retain 93.7% of their initial mobility after 300 days of storage in ambient air and show negligible mobility loss upon immersion in common processing solvents. These findings identify crosslinker dimensionality as a key parameter governing photocrosslinking efficiency and provide a foundation for high‐density, multilayer organic electronics.",
+   "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adfm.80114",
+   "oaStatus": "bronze",
+   "topic": "광가교 전반",
+   "topicScores": {
+    "광가교 리간드": 1,
+    "광가교 전반": 4
+   },
+   "queryTopics": [
+    "광가교 전반"
+   ],
+   "score": 4,
+   "autoPdf": true,
+   "filename": "Wenping Hu, Adv. Funct. Mater., 2026, Crosslinker Dimensionality as a Molecular Design Principle for Efficient Photocrosslinking of Conjugated Polymer Semiconductors",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1021/acsnano.6c15888",
+   "url": "https://doi.org/10.1021/acsnano.6c15888",
+   "titleEn": "Distinct Chiral Nanostructures of Graphene Quantum Dots Govern Divergent Passive and Active Enantioselective Transport across Biological Membranes",
+   "journal": "ACS Nano",
+   "journalAbbr": "ACS Nano",
+   "tier": 2,
+   "pubDate": "2026-12-04",
+   "year": "2026",
+   "authors": [
+    "Yichen Liu",
+    "Farbod Shirinichi",
+    "Alan Arizmendi Almaraz",
+    "Runyao Zhu",
+    "James E. Carpenter",
+    "Wei Zhang",
+    "Yamil Javier Colon",
+    "Yichun Wang"
+   ],
+   "corrAuthor": "Yichun Wang",
+   "corrConfirmed": true,
+   "abstract": "Chiral ligands can impart handedness to graphene quantum dots (GQDs), but how molecular stereochemistry generates nanoscale conformations and how biological membranes recognize these structures remain unclear. Here, a library of D- and L-amino-acid-functionalized GQDs was systematically and quantitatively examined using chiroptical spectroscopy, microscopy, density functional theory, ring-puckering analysis, and enhanced-sampling molecular dynamics. Computational analyses identified six representative ligand-dependent conformational families: twisted, twisted-boat, saddle-shaped, random-wave, hybrid, and unbuckled. These families were consistent with complementary experimental observations. The first three exhibited persistent, stereochemically biased deformation, whereas the latter three showed transient, spatially incoherent, or near-planar deformation. Apparent loading with small extracellular vesicles varied with GQD conformation and cholesterol-dependent membrane organization, while ligand hydrophobicity was more closely associated with the loading of effectively achiral GQDs. In contrast, energy-dependent cellular uptake was more strongly influenced by ligand identity, stereochemistry, surface density, and transporter-sensitive internalization than by GQD conformational class. These findings distinguish molecular from nanoscale structural chirality and establish pathway-specific design principles for controlling nanomaterial transport across biological membranes.",
+   "pdfUrl": "",
+   "oaStatus": "hybrid",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 2
+   },
+   "queryTopics": [
+    "CQD 리간드"
+   ],
+   "score": 2,
+   "autoPdf": true,
+   "filename": "Yichun Wang, ACS Nano, 2026, Distinct Chiral Nanostructures of Graphene Quantum Dots Govern Divergent Passive and Active Enantioselective Transport across Biological Membranes",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1021/acs.chemmater.6c02171",
+   "url": "https://doi.org/10.1021/acs.chemmater.6c02171",
+   "titleEn": "Self-Assembly Pathways to Long-Range Ordered Perovskite Superstructures",
+   "journal": "Chemistry of Materials",
+   "journalAbbr": "Chem. Mater.",
+   "tier": 2,
+   "pubDate": "2026-12-03",
+   "year": "2026",
+   "authors": [
+    "Pietro Castronovo",
+    "Riccardo Rubino",
+    "Yingying Tang",
+    "Peter Schall",
+    "Emanuele Marino",
+    "Gouranga Manna",
+    "Rodrigo Szostak",
+    "Fabrizio Messina",
+    "Alice Sciortino"
+   ],
+   "corrAuthor": "Alice Sciortino",
+   "corrConfirmed": true,
+   "abstract": "The self-assembly of colloidal nanocrystals (NCs) into ordered superstructures provides a versatile route to materials with collective optical properties transcending those of the constituents, yet the connection between the emergence of structural order and the onset of these properties remains poorly resolved. Here, we investigate the slow evaporation assembly of perovskite nanocrystals (PNCs) into micrometric supercubes (SCs) by correlating synchrotron small-angle X-ray scattering and photoluminescence (PL) at selected stages of the growth process, from early nucleation to fully developed superstructures. The final SCsa few micrometers in sizeexhibit a simple-cubic supracrystalline order, with a lattice constant compatible with partial ligand folding and interdigitation and crystalline domains exceeding 400 nm. Self-assembly is accompanied by a pronounced PL red shift, suggesting collective excitonic coupling. By interrupting the assembly at intermediate times, we uncover a multistage growth mechanism involving nucleation, domain growth, and lattice relaxation. By contextually tracking their PL, we find that the emission red shift is governed primarily by the extent and quality of supracrystalline order. Our results establish a direct structure-optical properties link in PNC superstructures and provide a general framework for rationally tuning collective emission through controlled assembly kinetics.",
+   "pdfUrl": "https://pubs.acs.org/cmatex/article-pdf/doi/10.1021/acs.chemmater.6c02171/69374043/cm6c02171.pdf",
+   "oaStatus": "hybrid",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 1
+   },
+   "queryTopics": [
+    "CQD 리간드"
+   ],
+   "score": 1,
+   "autoPdf": false,
+   "filename": "Alice Sciortino, Chem. Mater., 2026, Self-Assembly Pathways to Long-Range Ordered Perovskite Superstructures",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1016/j.cej.2026.184976",
+   "url": "https://doi.org/10.1016/j.cej.2026.184976",
+   "titleEn": "Self-assembled monolayers for high-efficiency and durable perovskite solar cells: molecular design, interface physics and strategies",
+   "journal": "Chemical Engineering Journal",
+   "journalAbbr": "Chem. Eng. J.",
+   "tier": 3,
+   "pubDate": "2026-12-01",
+   "year": "2026",
+   "authors": [
+    "Haoran Zhou",
+    "Mun Young Woo",
+    "Tae Hoon Park",
+    "Yekyung Kim",
+    "Sung Ho Kang"
+   ],
+   "corrAuthor": "Sung Ho Kang",
+   "corrConfirmed": true,
+   "abstract": "",
+   "pdfUrl": "",
+   "oaStatus": "closed",
+   "topic": "페로브스카이트 SAM",
+   "topicScores": {
+    "페로브스카이트 SAM": 2
+   },
+   "queryTopics": [
+    "페로브스카이트 SAM"
+   ],
+   "score": 2,
+   "autoPdf": false,
+   "filename": "Sung Ho Kang, Chem. Eng. J., 2026, Self-assembled monolayers for high-efficiency and durable perovskite solar cells molecular design, interface physics and strategies",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1016/j.bios.2026.119489",
+   "url": "https://doi.org/10.1016/j.bios.2026.119489",
+   "titleEn": "Microneedles-coupled programmable laser-printed electrochemical sensing chip for pretreatment-free onsite detection of multiple systemic pesticides",
+   "journal": "Biosensors and Bioelectronics",
+   "journalAbbr": "Biosens. Bioelectron.",
+   "tier": 3,
+   "pubDate": "2026-12-01",
+   "year": "2026",
+   "authors": [
+    "Jiahui Zhao",
+    "Yue Li",
+    "Yuanling Bing",
+    "Lei Ge",
+    "Feng Li",
+    "Xiaojuan Liu"
+   ],
+   "corrAuthor": "Xiaojuan Liu",
+   "corrConfirmed": true,
+   "abstract": "",
+   "pdfUrl": "",
+   "oaStatus": "closed",
+   "topic": "유해물질 검출 센서",
+   "topicScores": {
+    "유해물질 검출 센서": 2
+   },
+   "queryTopics": [
+    "유해물질 검출 센서"
+   ],
+   "score": 2,
+   "autoPdf": false,
+   "filename": "Xiaojuan Liu, Biosens. Bioelectron., 2026, Microneedles-coupled programmable laser-printed electrochemical sensing chip for pretreatment-free onsite detection of multiple systemic",
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1016/j.bios.2026.119476",
+   "url": "https://doi.org/10.1016/j.bios.2026.119476",
+   "titleEn": "An engineered signal-amplified biosensor platform for ultrasensitive detection of SOS-inducing genotoxicants",
+   "journal": "Biosensors and Bioelectronics",
+   "journalAbbr": "Biosens. Bioelectron.",
+   "tier": 3,
+   "pubDate": "2026-12-03",
+   "year": "2026",
+   "authors": [
+    "Jiajia Li",
+    "Yunpeng Su",
+    "Zhiqiang Chen",
+    "Yixiao Xiong",
+    "Junfeng Zhai",
+    "Yuying Bian",
+    "Erkang Wang",
+    "Xiaona Fang"
+   ],
+   "corrAuthor": "Xiaona Fang",
+   "corrConfirmed": true,
+   "abstract": "",
+   "pdfUrl": "",
+   "oaStatus": "closed",
+   "topic": "유해물질 검출 센서",
+   "topicScores": {
+    "유해물질 검출 센서": 2
+   },
+   "queryTopics": [
+    "변색 센서"
+   ],
+   "score": 2,
+   "autoPdf": false,
+   "filename": "Xiaona Fang, Biosens. Bioelectron., 2026, An engineered signal-amplified biosensor platform for ultrasensitive detection of SOS-inducing genotoxicants",
+   "source": "openalex"
+  }
+ ],
+ "others": [
+  {
+   "doi": "10.1039/d6qm00947f",
+   "titleEn": "Optimization strategies for self-assembled monolayers in high-performance inverted perovskite solar cells",
+   "journal": "Materials Chemistry Frontiers",
+   "pubDate": "2027-01-01",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1016/j.ccr.2026.218806",
+   "titleEn": "Buried interface engineering for CsPbI3-based perovskite solar cells: from fundamental mechanisms to device optimization",
+   "journal": "Coordination Chemistry Reviews",
+   "pubDate": "2026-12-01",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1021/acs.energyfuels.6c04863",
+   "titleEn": "Structural-Functional Synergistic co-SAMs for Mechanically Robust and Electrically Optimized Flexible Perovskite Solar Cells",
+   "journal": "Energy & Fuels",
+   "pubDate": "2026-11-30",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1002/advs.79058",
+   "titleEn": "Linking Monolayer Composition to Buried-Interface Formation and Photovoltaic Losses in Wide-Bandgap Perovskite Solar Cells",
+   "journal": "Advanced Science",
+   "pubDate": "2026-12-01",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1016/j.mssp.2026.111432",
+   "titleEn": "Dual-sided buried-interface regulation by potassium 4-aminobenzoate for efficient and stable NiOx-based inverted perovskite solar cells",
+   "journal": "Materials Science in Semiconductor Processing",
+   "pubDate": "2026-11-28",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1021/acsaem.6c02552",
+   "titleEn": "Molecular Doping Strategy for Optimizing Buried Interface Performance of Inverted Perovskite Solar Cells",
+   "journal": "ACS Applied Energy Materials",
+   "pubDate": "2026-12-01",
+   "topic": "페로브스카이트 SAM"
+  },
+  {
+   "doi": "10.1021/acs.iecr.6c04769",
+   "titleEn": "Toward High-Performance Blue Quantum Dots: Insights into Growth Mechanisms, Defect Control, Synthesis Strategies, and Their Optoelectronic Properties",
+   "journal": "Industrial & Engineering Chemistry Research",
+   "pubDate": "2026-12-05",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1016/j.chphi.2026.101231",
+   "titleEn": "From electronic states to emission kinetics: decoding fast and slow photoluminescence in silicon quantum dots",
+   "journal": "Chemical Physics Impact",
+   "pubDate": "2026-12-03",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1021/acsanm.6c05545",
+   "titleEn": "β-Cyclodextrin-Functionalized AgInS2 Quantum Dots with Deep-Red to Near-Infrared Emission as Bioimaging Nanoprobes",
+   "journal": "ACS Applied Nano Materials",
+   "pubDate": "2026-12-03",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1039/d6nr03000a",
+   "titleEn": "Fluorescence lifetime imaging of aptamer-functionalised InP/ZnS quantum dots reveals surface functionalisation and responses to bacterial environments",
+   "journal": "Nanoscale",
+   "pubDate": "2026-12-02",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1021/acsaenm.6c01243",
+   "titleEn": "Synthesis of Water-Dispersible Orange-Fluorescent Cesium Tin Bromide Perovskite Quantum Dots for Selective Detection of Normetanephrine",
+   "journal": "ACS Applied Engineering Materials",
+   "pubDate": "2026-12-01",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.62311/nesx/rp3dec-01122026",
+   "titleEn": "Learning How Surface Symmetry Shapes Light Emission in Colloidal Quantum Dots",
+   "journal": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+   "pubDate": "2026-12-01",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1016/j.eng.2026.07.042",
+   "titleEn": "Well-Dispersed and Well-Passivated Extended Short-Wave Infrared PbS Quantum Dot Ink Enables Imager with Response Approaching 2.4 μm",
+   "journal": "Engineering",
+   "pubDate": "2026-12-01",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1016/j.mtcomm.2026.116694",
+   "titleEn": "Spectral stability in pure-red perovskite quantum-dot LEDs: Mechanisms and stabilization strategies",
+   "journal": "Materials Today Communications",
+   "pubDate": "2026-11-28",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.3390/inorganics14120302",
+   "titleEn": "Upconversion, Downshifting and Graphene-Based Nanomaterials for Selective Heavy-Metal Detection: Synthesis, Recognition Mechanisms and Environmental Applications",
+   "journal": "Inorganics",
+   "pubDate": "2026-11-28",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1021/jacsau.6c01270",
+   "titleEn": "Simultaneous “A” and “X”-Site Ion Exchange in Colloidal All-Inorganic and Hybrid Perovskite Nanocrystals",
+   "journal": "JACS Au",
+   "pubDate": "2026-12-05",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1021/acs.jpcc.6c06508",
+   "titleEn": "From Obedience to Deviation: Solvent-Controlled Kasha-Vavilov Rule Behavior in CsPbBr3 Perovskite Nanocrystals",
+   "journal": "The Journal of Physical Chemistry C",
+   "pubDate": "2026-12-02",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1039/d6lc00389c",
+   "titleEn": "Autonomous paper valves using PDMS vacuum pumps as actuators for colorimetric chrono-sampling",
+   "journal": "Lab on a Chip",
+   "pubDate": "2027-01-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1039/d6an01348a",
+   "titleEn": "UV-activated nitrogen-doped carbon dots enable oxidase-mimicking catalysis for colorimetric epinephrine detection and ROS-mediated cancer cell killing",
+   "journal": "The Analyst",
+   "pubDate": "2027-01-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1039/d6ay02310j",
+   "titleEn": "Fe 3 O 4 @NA@MIPs-based molecularly imprinted nanozyme colorimetric platform with smartphone-assisted RGB readout for BPA detection",
+   "journal": "Analytical Methods",
+   "pubDate": "2026-12-03",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08624-0",
+   "titleEn": "Low-temperature-tolerant mesoporous single-atom iron nanozyme-based paper sensor with a smartphone for on-site non-destructive meat freshness monitoring in cold chain logistics",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-12-03",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08558-7",
+   "titleEn": "Dual-mode electrochemiluminescence and colorimetric sensing of carbaryl residues in fruits based on etched Fe-Co Prussian blue analogues: smartphone colorimetry for on-site screening",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-12-03",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.36306/konjes.1770504",
+   "titleEn": "ENVIRONMENTALLY BENIGN SYNTHESIS OF SILVER NANOPARTICLES VIA WASTE BROCCOLI LEAF EXTRACT FOR THE COLORIMETRIC DETECTION OF Cr⁶⁺ IONS",
+   "journal": "Konya Journal of Engineering Sciences",
+   "pubDate": "2026-12-03",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08555-w",
+   "titleEn": "Smartphone-assisted portable dual-mode sensor for rapid tetracycline detection based on molecularly imprinted nanozymes",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-12-02",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08601-7",
+   "titleEn": "Phosphohydrolase-like nanozyme for dual-mode colorimetric and electrochemical detection of parathion",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-12-02",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1021/acs.jafc.6c13565",
+   "titleEn": "From 1,2,3-Triazoles to Transducers: CuAAC Click Chemistry in Pesticide Residue Analysis: Principles, Sensor Architectures, and Emerging Applications",
+   "journal": "Journal of Agricultural and Food Chemistry",
+   "pubDate": "2026-12-02",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1021/acsanm.6c04913",
+   "titleEn": "A Smartphone-Assisted Colorimetric Sensor Based on Ce-Doped Carbon Dots for the Sensing of Total Antioxidant Capacity",
+   "journal": "ACS Applied Nano Materials",
+   "pubDate": "2026-12-02",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1039/d6dt01936f",
+   "titleEn": "Ferrocenylimidazole-based multiresponsive chemosensors for Al 3+, Fe 3+, Cr 3+, Cu 2+ and HSO 4 -: fluorescence, colorimetric, and electrochemical detection",
+   "journal": "Dalton Transactions",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.talanta.2026.131036",
+   "titleEn": "A homogeneous electrochemical-colorimetric dual-mode detection chip for β-hydroxybutyrate in milk",
+   "journal": "Talanta",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.ceramint.2026.11.408",
+   "titleEn": "Dual-Functional Eu3+-Doped Self-Activated KCa2Mg2V3O12 Phosphor: High-Sensitivity Ratiometric Optical Thermometry and Visual Colorimetric Temperature Sensing",
+   "journal": "Ceramics International",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s12161-026-03387-z",
+   "titleEn": "A Novel Biomimetic Enzyme-based Aptasensor for Colorimetric Detection of Sulfamethoxazole",
+   "journal": "Food Analytical Methods",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.fbio.2026.110649",
+   "titleEn": "A turn-on colorimetric sensor for sensitive detection of cyanide anion in food based on oxidase-mimicking activity of Cu-BDC-NH2 nanozyme",
+   "journal": "Food Bioscience",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.talanta.2026.131062",
+   "titleEn": "Regulation of dual triplet-state energy-transfer pathways from tosufloxacin in a lanthanide coordination polymer for ratiometric fluorescence and colorimetric detection of PFOS",
+   "journal": "Talanta",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.aca.2026.346634",
+   "titleEn": "A four-channel colorimetric sensing array based on moisture-resistant ZIF-11@Dye@COF composite for early warning of aflatoxin",
+   "journal": "Analytica Chimica Acta",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.sbsr.2026.101118",
+   "titleEn": "Construction of a portable foam-board-based colorimetric micro-pad (FB-CμPAD) for on-site detection of heparin in human biofluids using toluidine blue as a metachromatic optical probe",
+   "journal": "Sensing and Bio-Sensing Research",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.carpta.2026.101303",
+   "titleEn": "Portable Colorimetric Sensor Based on Alcohol-Responsive Chiral Cellulose Nanocrystals Intertwined with a Hydrogen-Bonded Polymeric Network",
+   "journal": "Carbohydrate Polymer Technologies and Applications",
+   "pubDate": "2026-12-01",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1016/j.talanta.2026.131048",
+   "titleEn": "Dual-Locked Cas12a biosensor for Highly Specific Detection of DNA in Ginseng Products by the Naked Eye",
+   "journal": "Talanta",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08551-0",
+   "titleEn": "Bimodal optical nanosensor based on upconversion fluorescence resonance energy transfer and gold nanoparticle interactions for sensitive colorimetric and fluorometric detection of ractopamine in pork",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-11-30",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.microc.2026.120419",
+   "titleEn": "Machine learning-assisted PtFe nanozyme three-channel colorimetric sensor array for highly sensitive discrimination of thirteen metal ions",
+   "journal": "Microchemical Journal",
+   "pubDate": "2026-11-30",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.microc.2026.120488",
+   "titleEn": "Competitive host-guest plasmonic hydrogel patch for extraction-free visual screening of pesticide residues on solid surfaces",
+   "journal": "Microchemical Journal",
+   "pubDate": "2026-11-30",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1007/s10570-026-07335-2",
+   "titleEn": "AgNPs immobilized on TEMPO-oxidized cellulose nanocrystals for colorimetric Hg2+ detection with Fe3+ interference suppression",
+   "journal": "Cellulose",
+   "pubDate": "2026-11-29",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1002/anse.70156",
+   "titleEn": "Hollow CeO 2 Nanomaterials With Rich Oxygen Vacancies and Its Light-Excited Oxidase Mechanism for Colorimetric Pharmaceutical Detection",
+   "journal": "Analysis & Sensing",
+   "pubDate": "2026-11-28",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.microc.2026.120477",
+   "titleEn": "Advanced immunosensor based on Cu-PTPA and ZIF-8/ZIF-67 for sensitive electrochemical and colorimetric detection of CA19-9",
+   "journal": "Microchemical Journal",
+   "pubDate": "2026-11-28",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08594-3",
+   "titleEn": "Lanthanide-doped PdCoZnNi nanozymes with enhanced peroxidase-like activity for ultrasensitive colorimetric detection of thiram",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-11-27",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1039/d6an01298a",
+   "titleEn": "Ru nanoparticles confined in yolk-shell SiO 2 hollow spheres with boosted activity for smartphone-assisted colorimetric assay of dopamine at neutral pH",
+   "journal": "The Analyst",
+   "pubDate": "2027-01-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1039/d6an01247g",
+   "titleEn": "Smartphone-assisted colorimetric sensing of Cr(vi) in water samples based on a Zr-Fe/CeO 2 @Pt nanozyme- and ascorbic acid-mediated strategy",
+   "journal": "The Analyst",
+   "pubDate": "2027-01-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08580-9",
+   "titleEn": "Chemical redox-cycling based colorimetric and smartphone-assisted sensing platform for phenol detection by using bifunctional copper-based metal-organic frameworks",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-12-04",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1039/d6nr03644a",
+   "titleEn": "Machine learning-driven smartphone-assisted fluorescence detection of nitrofurantoin in honey and milk samples using Eu 3+ -doped Nb 2 C MXene quantum dots",
+   "journal": "Nanoscale",
+   "pubDate": "2026-12-02",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s11164-026-06192-9",
+   "titleEn": "Fe/Co-MOF/Fe-MOF composite nanozymes for smartphone-assisted colorimetric and electrochemical dual-mode detection of hydrogen peroxide",
+   "journal": "Research on Chemical Intermediates",
+   "pubDate": "2026-12-02",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.bioorg.2026.110849",
+   "titleEn": "Enzyme-cascade-amplified paper-based dual-modal colorimetric and smartphone detection of tyrosinase enabled by TiO2/CNs nanozyme",
+   "journal": "Bioorganic Chemistry",
+   "pubDate": "2026-12-02",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08588-1",
+   "titleEn": "Microplasma-assisted synthesis of Fe/ZIF-8 for dual-mode colorimetric and smartphone-assisted detection of nitrite",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1002/rar2.70770",
+   "titleEn": "Machine-Learning-Assisted Development of a Piezoelectrically Enhanced BiFeO 3 /MoS 2 Nanozyme for Smartphone-Based Multianalyte Colorimetric Sensing",
+   "journal": "Rare Metals",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.microc.2026.120555",
+   "titleEn": "A smartphone-integrated machine learning-assisted colorimetric chemosensor for EDTA-modulated selective detection of Fe3+ and UO22+ ions",
+   "journal": "Microchemical Journal",
+   "pubDate": "2026-12-01",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.1016/j.talanta.2026.131034",
+   "titleEn": "Harmonizing visual screening with electrochemical confirmation: A smartphone-assisted lateral flow assay based on a bimetallic twin-crystal nanozyme for AFB1",
+   "journal": "Talanta",
+   "pubDate": "2026-11-27",
+   "topic": "변색 센서"
+  },
+  {
+   "doi": "10.3390/chemosensors14120265",
+   "titleEn": "Atomic-Scale Insights into Toxic Gas Adsorption and Sensing on Ti- and V-Doped Twin T-Graphene",
+   "journal": "Chemosensors",
+   "pubDate": "2026-11-27",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1016/j.diamond.2026.114455",
+   "titleEn": "A DFT study on gas-sensing properties of Cu, Pd, Rh, Ru doped h-BN monolayers toward industrial toxic gases (H2S, HCN, ClCN)",
+   "journal": "Diamond and Related Materials",
+   "pubDate": "2026-12-02",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1007/s00604-026-08600-8",
+   "titleEn": "MXene@AuNPs/PTAD-based electrochemical platform for simultaneous detection of toxic heavy metals in food samples",
+   "journal": "Microchimica Acta",
+   "pubDate": "2026-12-04",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1039/d6ay01787h",
+   "titleEn": "A DTPA-modified Fe 3 O 4 magnetic nanoadsorbent for preconcentration of heavy metal ions in mineral brine samples and their determination by graphite furnace atomic absorption spectrometry (GFAAS)",
+   "journal": "Analytical Methods",
+   "pubDate": "2026-12-03",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1016/j.saa.2026.129241",
+   "titleEn": "Ultrasensitive Hg2+ detection from PATP-functionalized graphene oxide/Ag Nanocubes composite SERS fiber probes",
+   "journal": "Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy",
+   "pubDate": "2026-12-03",
+   "topic": "유해물질 검출 센서"
+  },
+  {
+   "doi": "10.1016/j.microc.2026.120501",
+   "titleEn": "Portable on-chip sensor based on 1T-MoS₂/PPy-modified screen-printed electrodes for trace heavy metal ions",
+   "journal": "Microchemical Journal",
+   "pubDate": "2026-12-01",
+   "topic": "유해물질 검출 센서"
+  }
+ ],
+ "note": "papers=설정 저널 소속 후보(관련도 사전 판정만 한 상태), others=설정 밖 저널(제목 일치만). 최종 선별·요약은 Claude 예약 작업이 합니다."
+}
