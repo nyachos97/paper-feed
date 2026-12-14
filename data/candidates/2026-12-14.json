@@ -1,22 +1,22 @@
 {
  "date": "2026-12-14",
- "generatedAt": "2026-12-14T17:48:48+09:00",
+ "generatedAt": "2026-12-14T18:16:04+09:00",
  "searchFrom": "2026-12-04",
  "sources": {
   "openalex": {
-   "ok": 32,
-   "fail": 1
+   "ok": 27,
+   "fail": 6
   },
   "crossref": {
-   "ok": 1,
+   "ok": 6,
    "fail": 0
   },
   "unpaywall": {
-   "ok": 8,
+   "ok": 19,
    "fail": 0
   }
  },
- "count": 11,
+ "count": 22,
  "papers": [
   {
    "doi": "10.1002/adma.75992",
@@ -97,6 +97,73 @@
    "source": "openalex"
   },
   {
+   "doi": "10.1002/anie.2925916",
+   "url": "https://doi.org/10.1002/anie.2925916",
+   "titleEn": "Chiral-Hydrazide-Ligand Promoted Copper-Catalyzed Intramolecular Desymmetrization via C(sp 2 )-C(sp 3 ) Coupling of Cyclohexanones",
+   "journal": "Angewandte Chemie International Edition",
+   "journalAbbr": "Angew. Chem. Int. Ed.",
+   "tier": 1,
+   "pubDate": "2026-12-09",
+   "year": "2026",
+   "authors": [
+    "Xinghao Jin",
+    "Tongkun Wang",
+    "Jilong Lai",
+    "Xiao‐Song Xue",
+    "Dawei Ma"
+   ],
+   "corrAuthor": "Dawei Ma (추정)",
+   "corrConfirmed": false,
+   "abstract": "We report a copper-catalyzed enantioselective intramolecular α-arylation of aryl-bromide-tethered cyclohexanones for the construction of 2-aza-3,4-benzobicyclo[3.3.1]nonane skeletons. Key features of this method include: 1) Activation of aryl bromides by a copper catalyst under mild conditions (typically 45°C, 5 mol% CuI, and 7.5 mol% ligand), which represents the first copper-catalyzed intramolecular desymmetrizing α-arylation of cyclohexanone-derived substrates using aryl bromides; 2) Broad substrate scope and generally excellent enantioselectivity (over 50 examples, up to 96% yield and 99% ee) and 3) Mechanistic studies supported by DFT calculations support our proposal that the sodium cation plays a unique role, which not only lowers the oxidative-addition barrier of aryl bromides but also controls enantioselectivity through an ionic directing mode via a ligand-sodium enolate interaction.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "광가교 전반",
+   "topicScores": {
+    "광가교 전반": 2
+   },
+   "queryTopics": [
+    "광가교 리간드"
+   ],
+   "score": 2,
+   "autoPdf": true,
+   "filename": "Dawei Ma, Angew. Chem. Int. Ed., 2026, Chiral-Hydrazide-Ligand Promoted Copper-Catalyzed Intramolecular Desymmetrization via C(sp 2 )-C(sp 3 ) Coupling of Cyclohexanones",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1021/jacs.6c16673",
+   "url": "https://doi.org/10.1021/jacs.6c16673",
+   "titleEn": "Noninnocent Ligands in the Li+ Solvation Shell: Ligand Exchange Governs Interfacial Chemistry in Lithium Metal Batteries",
+   "journal": "Journal of the American Chemical Society",
+   "journalAbbr": "J. Am. Chem. Soc.",
+   "tier": 1,
+   "pubDate": "2026-12-13",
+   "year": "2026",
+   "authors": [
+    "Seon Yeong Cho",
+    "Donguk Shin",
+    "Taegyu Jang",
+    "Yuha Ahn",
+    "Chang Yun Son",
+    "Hye Ryung Byon"
+   ],
+   "corrAuthor": "Hye Ryung Byon (추정)",
+   "corrConfirmed": false,
+   "abstract": "The solid-electrolyte interphase (SEI) in lithium (Li) metal batteries is closely tied to the Li+ solvation shell, yet solvation structures are commonly treated as static ensembles, and diluents in localized high-concentration electrolytes (LHCEs) are assumed to be noncoordinating additives that remain outside the Li+ solvation shell. Here, we report an electrolyte in which neither assumption holds. In a fluorinated ether electrolyte, bis(2,2,2-trifluoroethyl) ether (BTFE), an archetypal diluent, enters the Li+ primary solvation shell as a weakly bound and rapidly exchanging ligand, likely serving as a structurally noninnocent coordination. This coordination strengthens Li+-FSI- pairing while keeping the shell labile: ion aggregates continuously assemble and dissociate instead of forming stagnant networks, unlike the segregated, long-lived aggregates of a diluent-based LHCE. First-principles-parametrized polarizable molecular dynamics simulations, benchmarked against species-resolved transport measurements and extended to electrified interfaces under applied bias, show that this labile, anion-enriched environment persists inside the electric double layer and sustains FSI- delivery to the electrode. Extensive anion reduction follows on Li metal, generating thin and dense interphases on both the Li anode and the LiNi0.8Co0.1Mn0.1O2 cathode, suppressing inactive Li and enabling stable cycling in pouch cells (97.86% capacity retention over 100 cycles). Ligand lability therefore emerges, alongside solvation structure, as a determinant of interphase chemistry and as a practical criterion for cosolvent selection.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 2
+   },
+   "queryTopics": [
+    "광가교 리간드"
+   ],
+   "score": 2,
+   "autoPdf": true,
+   "filename": "Hye Ryung Byon, J. Am. Chem. Soc., 2026, Noninnocent Ligands in the Li+ Solvation Shell Ligand Exchange Governs Interfacial Chemistry in Lithium Metal Batteries",
+   "source": "crossref"
+  },
+  {
    "doi": "10.1002/ange.9643054",
    "url": "https://doi.org/10.1002/ange.9643054",
    "titleEn": "Homochiral-Induced Cleavable Metal-Organic Framework Films for Switchable Circularly Polarized Luminescence",
@@ -127,6 +194,41 @@
    "autoPdf": false,
    "filename": "Jian Zhang, Angew. Chem. Int. Ed., 2026, Homochiral-Induced Cleavable Metal-Organic Framework Films for Switchable Circularly Polarized Luminescence",
    "source": "openalex"
+  },
+  {
+   "doi": "10.1002/anie.9542805",
+   "url": "https://doi.org/10.1002/anie.9542805",
+   "titleEn": "Ligand Relay Catalysis (LRC) Enables Dynamic Kinetic Asymmetric Transformation (DyKAT) of Atropisomeric Biaryls",
+   "journal": "Angewandte Chemie International Edition",
+   "journalAbbr": "Angew. Chem. Int. Ed.",
+   "tier": 1,
+   "pubDate": "2026-12-11",
+   "year": "2026",
+   "authors": [
+    "Kun Wang",
+    "Jiayu Liang",
+    "Xuanzhu Huo",
+    "Bing Xu",
+    "Hui Qian",
+    "Zhan‐Ming Zhang",
+    "Can Zhu"
+   ],
+   "corrAuthor": "Can Zhu (추정)",
+   "corrConfirmed": false,
+   "abstract": "Dynamic kinetic asymmetric transformation (DyKAT) of atropisomeric heterobiaryls features high efficiency, directly starting from racemic mixtures and offering a theoretical yield of 100%. However, conventional DyKAT is not applicable to atropisomeric biaryls, due to the problematic epimerization in the crowded six-membered metallacycle bearing a multidentate chiral ligand. Herein, we employed the key ligand relay catalysis (LRC) strategy to address this issue by utilizing a chiral phosphine ligand together with an achiral triarylphosphine (PAr 3 ), thereby developing the palladium-catalyzed DyKAT of racemic atropisomeric biaryls with arylboronic acids. The achiral ligand promotes ligand exchange, forming a six-membered palladacycle with a lower rotational barrier, which facilitates rapid atropisomeric epimerization and thus enables DyKAT. Mechanistic studies support a pathway wherein oxidative addition occurs nonselectively, followed by PAr 3 -mediated epimerization and enantioselective arylation. The robustness nature of the LRC strategy for the DyKAT reaction is reflected by a broad range of electron-deficient and electron-rich arylboronic acids as well as various biaryl electrophiles.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 1
+   },
+   "queryTopics": [
+    "광가교 리간드"
+   ],
+   "score": 1,
+   "autoPdf": false,
+   "filename": "Can Zhu, Angew. Chem. Int. Ed., 2026, Ligand Relay Catalysis (LRC) Enables Dynamic Kinetic Asymmetric Transformation (DyKAT) of Atropisomeric Biaryls",
+   "source": "crossref"
   },
   {
    "doi": "10.1021/acs.analchem.6c07896",
@@ -231,7 +333,7 @@
     "Jian Lv",
     "Jieyi Zeng",
     "Yaqin Gao",
-    "F. Li",
+    "Feiya Li",
     "Shengao Jing",
     "Yanru Xu",
     "Fangmeng Liu",
@@ -367,6 +469,191 @@
    "source": "openalex"
   },
   {
+   "doi": "10.1021/acs.nanolett.6c03105",
+   "url": "https://doi.org/10.1021/acs.nanolett.6c03105",
+   "titleEn": "Intrinsic Localization of Superradiance in Two-Dimensional Perovskite Nanocrystal Superlattices",
+   "journal": "Nano Letters",
+   "journalAbbr": "Nano Lett.",
+   "tier": 2,
+   "pubDate": "2026-12-08",
+   "year": "2026",
+   "authors": [
+    "T. P. Tan Nguyen",
+    "Dmitry Baranov"
+   ],
+   "corrAuthor": "Dmitry Baranov (추정)",
+   "corrConfirmed": false,
+   "abstract": "Superradiance in perovskite nanocrystal superlattices is usually discussed as a collective response of many emitters, yet experiments suggest that only finite nanocrystal domains participate coherently. Here, we theoretically investigate single-excitation superradiance as a function of morphology and nanocrystal size in two-dimensional (2D) CsPbBr3 nanocrystal superlattices. It is found that as the superlattice size approaches half the resonance wavelength, the brightest state localizes into roughly elliptical superradiant domains, tens of nanocrystals long, with an average aspect ratio of approximately 2.0. In kinked superlattices, superradiance could be further localized at the corners. The localization appears to be universal for square, hollow, and dimer 2D superlattices and for nanocrystal sizes LNC = 5-20 nm, which are relevant for experiments. The results suggest that finite superradiant domains can arise intrinsically from the collective radiative coupling in extended nanocrystal solids.",
+   "pdfUrl": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c03105/69420466/acs.nanolett.6c03105.pdf",
+   "oaStatus": "",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 2
+   },
+   "queryTopics": [
+    "광가교 리간드"
+   ],
+   "score": 2,
+   "autoPdf": true,
+   "filename": "Dmitry Baranov, Nano Lett., 2026, Intrinsic Localization of Superradiance in Two-Dimensional Perovskite Nanocrystal Superlattices",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1021/acs.nanolett.6c04709",
+   "url": "https://doi.org/10.1021/acs.nanolett.6c04709",
+   "titleEn": "Quantitative Absorption Spectroscopy at the Few-Nanocrystal Limit",
+   "journal": "Nano Letters",
+   "journalAbbr": "Nano Lett.",
+   "tier": 2,
+   "pubDate": "2026-12-08",
+   "year": "2026",
+   "authors": [
+    "Ines Amersdorffer",
+    "Andreas Singldinger",
+    "Nina A. Henke",
+    "Anna Abfalterer",
+    "Patrick Ganswindt",
+    "Jonathan Noé",
+    "Thomas Hümmer",
+    "David Hunger",
+    "Alexander S. Urban"
+   ],
+   "corrAuthor": "Alexander S. Urban (추정)",
+   "corrConfirmed": false,
+   "abstract": "Single-particle spectroscopy has transformed nanoscale materials research, yet quantitative access to optical absorption remains highly challenging. Here, we introduce cavity-enhanced hyperspectral imaging for quantitative absorption spectroscopy at the few-nanocrystal limit. By integrating nanoscale samples into a high-finesse optical microcavity, light-matter interaction is enhanced sufficiently to enable parts-per-million-sensitive hyperspectral extinction imaging and quantitative absorption spectroscopy. Using CsPbBr3 nanocubes, we determine spectrally resolved absorption cross sections for clusters containing as few as three nanocrystals and observe linear scaling over nearly 2 orders of magnitude. The extracted single-nanocrystal absorption cross section of (8.1 ± 0.8) × 10-14 cm2 at 460 nm is comparable in magnitude to an independently determined transient-absorption value. Correlative atomic force microscopy and cryogenic photoluminescence measurements further link morphology, absolute absorption, and discrete emission features within identical nanoscale objects. These results establish quantitative absorption as a complementary observable for single-particle nano-optics and enable direct structure-property correlations beyond emission-based measurements.",
+   "pdfUrl": "https://www.researchsquare.com/article/rs-8852976/latest.pdf",
+   "oaStatus": "",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 2
+   },
+   "queryTopics": [
+    "광가교 리간드"
+   ],
+   "score": 2,
+   "autoPdf": true,
+   "filename": "Alexander S. Urban, Nano Lett., 2026, Quantitative Absorption Spectroscopy at the Few-Nanocrystal Limit",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1021/acs.analchem.6c05546",
+   "url": "https://doi.org/10.1021/acs.analchem.6c05546",
+   "titleEn": "Synergistic Engineering of Cobalt Single Atom and Ligand Defects in UiO-66-NH2 Drives Low-Potential Electrochemiluminescence of CdS Nanocrystals for Detecting Microplastics",
+   "journal": "Analytical Chemistry",
+   "journalAbbr": "Anal. Chem.",
+   "tier": 2,
+   "pubDate": "2026-12-09",
+   "year": "2026",
+   "authors": [
+    "Yuqin Yang",
+    "Qin Hu",
+    "Zhaochen Li",
+    "Ruo Yuan",
+    "Shihong Chen"
+   ],
+   "corrAuthor": "Shihong Chen (추정)",
+   "corrConfirmed": false,
+   "abstract": "Cadmium sulfide nanocrystals (CdS NCs) with excellent photophysical and electrochemical properties have inspired widespread interest in electrochemiluminescence (ECL) field. However, low ECL efficiency and high ECL potential severely restrict their practical application. This work developed a synergistic engineering of cobalt single atom (CoSA) and ligand defects in zirconium-based metal-organic framework (UiO-66-NH2) to drive low potential ECL of CdS NCs. Ligand defects were engineered into UiO-66-NH2 to efficiently anchor CoSA, obtaining L-UiO-66-NH2@CoSA catalyst. CoSA efficiently catalyzed the reduction of coreactant H2O2 to generate OH• and O2•-. Meanwhile, ligand defects also acted as electron traps to effectively promote the recombination of electron-hole pairs in CdS NCs. The synergistic interplay of CoSA as a catalyst and ligand defects as electron traps ultimately enables CdS NCs to generate strong ECL emission at a low ECL potential of -0.80 V (vs Ag/AgCl). Using the emerging environmental pollutants polyvinyl chloride (PVC) and polystyrene (PS) as the target models, CdS/L-UiO-66-NH2@CoSA coupled with an “AND” logic gate nucleic acid amplification driven by aptamer specific recognition to achieve sensitive ECL detection of PVC and PS. The detection limits were 1.01 ng/mL and 1.31 ng/mL, respectively. This work not only breaks through the key bottlenecks of conventional CdS NCs in ECL applications, but also provides a promising approach for the monitoring of MPs pollutants in environmental systems.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 2
+   },
+   "queryTopics": [
+    "광가교 리간드"
+   ],
+   "score": 2,
+   "autoPdf": true,
+   "filename": "Shihong Chen, Anal. Chem., 2026, Synergistic Engineering of Cobalt Single Atom and Ligand Defects in UiO-66-NH2 Drives Low-Potential Electrochemiluminescence of CdS Nanocrystals fo",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1038/s41467-026-80208-1",
+   "url": "https://doi.org/10.1038/s41467-026-80208-1",
+   "titleEn": "Bio-inspired molecular design enables high-stability perovskite quantum dots",
+   "journal": "Nature Communications",
+   "journalAbbr": "Nat. Commun.",
+   "tier": 2,
+   "pubDate": "2026-12-11",
+   "year": "2026",
+   "authors": [
+    "Yuhang Cui",
+    "Xinghua Yan",
+    "Xiangyu Liu",
+    "Siyan Gao",
+    "Yuanzhuang Cheng",
+    "Xiangru Tao",
+    "Xuegang Liu",
+    "Shuyue Dong",
+    "Xiangxin Meng",
+    "Zicong Jin",
+    "Junheng Dou",
+    "Dan Wu",
+    "Cheng Li",
+    "Jie Yang",
+    "Yuetong Kang",
+    "Lian Duan",
+    "Jian Xu",
+    "Dongxin Ma"
+   ],
+   "corrAuthor": "Dongxin Ma (추정)",
+   "corrConfirmed": false,
+   "abstract": "",
+   "pdfUrl": "https://www.nature.com/articles/s41467-026-80208-1_reference.pdf",
+   "oaStatus": "",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 2
+   },
+   "queryTopics": [
+    "페로브스카이트 SAM"
+   ],
+   "score": 2,
+   "autoPdf": true,
+   "filename": "Dongxin Ma, Nat. Commun., 2026, Bio-inspired molecular design enables high-stability perovskite quantum dots",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1038/s41467-026-80665-8",
+   "url": "https://doi.org/10.1038/s41467-026-80665-8",
+   "titleEn": "Interface-directed charge regulation enables efficient quantum dots/organic hybrid tandem LEDs",
+   "journal": "Nature Communications",
+   "journalAbbr": "Nat. Commun.",
+   "tier": 2,
+   "pubDate": "2026-12-14",
+   "year": "2026",
+   "authors": [
+    "Ye Wang",
+    "Dong-Ying Zhou",
+    "Aziz Khan",
+    "Sheng-Fu Wang",
+    "Wei-Zhi Liu",
+    "Wan-Shan Shen",
+    "Zuo-Quan Jiang",
+    "Yun Chi",
+    "Pi-Tai Chou",
+    "Ya-Kun Wang",
+    "Liang-Sheng Liao"
+   ],
+   "corrAuthor": "Liang-Sheng Liao (추정)",
+   "corrConfirmed": false,
+   "abstract": "",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 2
+   },
+   "queryTopics": [
+    "광가교 리간드"
+   ],
+   "score": 2,
+   "autoPdf": true,
+   "filename": "Liang-Sheng Liao, Nat. Commun., 2026, Interface-directed charge regulation enables efficient quantum dots organic hybrid tandem LEDs",
+   "source": "crossref"
+  },
+  {
    "doi": "10.1039/d6ta07757a",
    "url": "https://doi.org/10.1039/d6ta07757a",
    "titleEn": "Pyrene-based Self-Assembled Monolayer for Co-evaporated FA 1-X MA X PbI 3 Solar Cells",
@@ -444,6 +731,119 @@
    "autoPdf": false,
    "filename": "Tsvetelina Merdzhanova, Sol. RRL, 2026, Fabrication Strategies for High-Performance Perovskite Solar Modules on Fluorine-Doped Tin Oxide Front Contacts",
    "source": "openalex"
+  },
+  {
+   "doi": "10.1002/solr.70571",
+   "url": "https://doi.org/10.1002/solr.70571",
+   "titleEn": "3D/2D CsPbBr 3 /CsPb 2 Br 5 Perovskite Composites for Photocatalytic CO 2 Reduction in a Gas-Diffusion Reactor",
+   "journal": "Solar RRL",
+   "journalAbbr": "Sol. RRL",
+   "tier": 3,
+   "pubDate": "2026-12-11",
+   "year": "2026",
+   "authors": [
+    "Sumit S. Bhosale",
+    "Megha",
+    "Harikumar Bethanasamy",
+    "Chaoyun Tang",
+    "Kulbir Kaur Ghuman",
+    "Takashi Yamamoto",
+    "Nianqiang Wu",
+    "Dongling Ma"
+   ],
+   "corrAuthor": "Dongling Ma (추정)",
+   "corrConfirmed": false,
+   "abstract": "Perovskite nanocrystals (PNCs) have garnered significant attention due to their remarkable optoelectronic properties, with photocatalytic CO 2 reduction emerging as a particularly promising application. However, the poor environmental stability of lead halide PNCs remains a major barrier to practical application. Therefore, a postsynthesis approach has been devised to synthesize 3D/2D CsPbBr 3 /CsPb 2 Br 5 perovskite composite, which combines the activity of CsPbBr 3 with the stability provided by CsPb 2 Br 5 . The resulting composite was employed for photocatalytic CO 2 reduction under water-rich conditions using a gas-diffusion photoreactor system. Compared to standard Cs x FA 1- x PbBr 3 PNCs, the 3D/2D composite exhibited similar CO production rate (39.2 μmol g -1 h -1 vs. 33.7 μmol g -1 h -1 ) at the beginning, and then obviously enhanced stability in a wet atmosphere for 12 h, showing continuous CO production. X-ray absorption spectroscopy was conducted to gain insights into the structural and electronic environment of the active sites and revealed that Br ions in the composite are more electron-deficient and exhibit greater bond disorder than in Cs x FA 1- x PbBr 3 . Density functional theory calculations unveils that CO 2 molecule preferentially adsorbs at the Cs surface atoms, and bromide vacancies further enhance CO 2 activation.",
+   "pdfUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/solr.70571",
+   "oaStatus": "",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 1
+   },
+   "queryTopics": [
+    "페로브스카이트 SAM"
+   ],
+   "score": 1,
+   "autoPdf": false,
+   "filename": "Dongling Ma, Sol. RRL, 2026, 3D 2D CsPbBr 3 CsPb 2 Br 5 Perovskite Composites for Photocatalytic CO 2 Reduction in a Gas-Diffusion Reactor",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1021/acsami.6c15318",
+   "url": "https://doi.org/10.1021/acsami.6c15318",
+   "titleEn": "From Spiro-OMeTAD to SFX: Interface-Driven Hole Transport Material Design for High-Performance Perovskite Solar Cells",
+   "journal": "ACS Applied Materials & Interfaces",
+   "journalAbbr": "ACS Appl. Mater. Interfaces",
+   "tier": 3,
+   "pubDate": "2026-12-11",
+   "year": "2026",
+   "authors": [
+    "Sabarinathan Nagaraj",
+    "Birsen Sahin",
+    "Murat Ebic",
+    "Phani Kumar Kodali",
+    "Zekeriya Biyiklioglu",
+    "Muhammad Ans",
+    "Emre Guzel",
+    "Faranak Sadegh",
+    "Daniel Prochowicz",
+    "Pankaj Yadav",
+    "Surya Prakash Singh",
+    "Seckin Akin"
+   ],
+   "corrAuthor": "Seckin Akin (추정)",
+   "corrConfirmed": false,
+   "abstract": "Interfacial charge recombination and insufficient operational stability remain major barriers to the practical deployment of perovskite solar cells (PSCs), particularly in devices employing conventional doped Spiro-OMeTAD as the hole transport material (HTM). Here, we report spiro-[fluorene-9,9′-xanthene] (SFX) core-based SP-06, a molecularly engineered HTM designed to improve energy level alignment, interfacial charge extraction, and environmental robustness in perovskite photovoltaics. Optoelectronic analyses reveal that SP-06 enables more efficient hole extraction from the perovskite absorber, as evidenced by pronounced photoluminescence quenching, accelerated carrier decay dynamics, and reduced interfacial trap densities compared to state-of-the-art Spiro-OMeTAD. Ultraviolet photoelectron spectroscopy (UPS) shows that SP-06 possesses a deeper highest occupied molecular orbital (HOMO) level, improving energetic alignment with the perovskite valence band and suppressing non-radiative recombination. In addition, SP-06 forms compact and uniform HTM films with improved surface morphology, contributing to enhanced interfacial stability. Devices incorporating SP-06 achieve a power conversion efficiency (PCE) approaching 23%, with simultaneous enhancements in open-circuit voltage (VOC) and fill factor (FF) relative to Spiro-OMeTAD-based counterparts. Moreover, SP-06-based devices exhibit markedly improved stability, retaining 90% of their initial efficiency after 2000 h of prolonged illumination. These results highlight the critical role of interface-driven HTM design and demonstrate that SP-06 provides an effective pathway toward efficient and durable perovskite photovoltaics.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "유해물질 검출 센서",
+   "topicScores": {
+    "유해물질 검출 센서": 1
+   },
+   "queryTopics": [
+    "페로브스카이트 SAM"
+   ],
+   "score": 1,
+   "autoPdf": false,
+   "filename": "Seckin Akin, ACS Appl. Mater. Interfaces, 2026, From Spiro-OMeTAD to SFX Interface-Driven Hole Transport Material Design for High-Performance Perovskite Solar Cells",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1039/d6ta07296h",
+   "url": "https://doi.org/10.1039/d6ta07296h",
+   "titleEn": "Self-assembled carbazole oligomers as anode interlayers for efficient organic photovoltaics",
+   "journal": "Journal of Materials Chemistry A",
+   "journalAbbr": "J. Mater. Chem. A",
+   "tier": 3,
+   "pubDate": "2027-01-01",
+   "year": "2027",
+   "authors": [
+    "Yanzhi Tu",
+    "Ling Hong",
+    "Houji Cai",
+    "Zixin Huang",
+    "Yingying Meng",
+    "Xuanang Luo",
+    "Wenkai Zhong",
+    "Fei Huang",
+    "Yong Cao"
+   ],
+   "corrAuthor": "Yong Cao (추정)",
+   "corrConfirmed": false,
+   "abstract": "Linkage topology and anchoring-spacer length regulate the interfacial properties of self-assembly interlayers. 33-2PACz combines strong adsorption, defect passivation and enhanced charge transport, achieving a PCE of 19.8% in organic solar cells.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "페로브스카이트 SAM",
+   "topicScores": {
+    "페로브스카이트 SAM": 1
+   },
+   "queryTopics": [
+    "페로브스카이트 SAM"
+   ],
+   "score": 1,
+   "autoPdf": false,
+   "filename": "Yong Cao, J. Mater. Chem. A, 2027, Self-assembled carbazole oligomers as anode interlayers for efficient organic photovoltaics",
+   "source": "crossref"
   }
  ],
  "others": [
@@ -725,7 +1125,7 @@
    "titleEn": "Machine learning-driven smartphone-assisted fluorescence detection of nitrofurantoin in honey and milk samples using Eu 3+ -doped Nb 2 C MXene quantum dots",
    "journal": "Nanoscale",
    "pubDate": "2027-01-01",
-   "topic": "변색 센서"
+   "topic": "CQD 리간드"
   },
   {
    "doi": "10.1021/acs.jchemed.6c00524",
