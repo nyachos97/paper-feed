@@ -1,22 +1,22 @@
 {
  "date": "2026-12-29",
- "generatedAt": "2026-12-29T11:36:05+09:00",
+ "generatedAt": "2026-12-29T12:08:28+09:00",
  "searchFrom": "2026-12-19",
  "sources": {
   "openalex": {
-   "ok": 33,
-   "fail": 0
+   "ok": 28,
+   "fail": 5
   },
   "crossref": {
-   "ok": 0,
+   "ok": 5,
    "fail": 0
   },
   "unpaywall": {
-   "ok": 2,
+   "ok": 7,
    "fail": 0
   }
  },
- "count": 2,
+ "count": 7,
  "papers": [
   {
    "doi": "10.1002/anie.4040281",
@@ -106,6 +106,185 @@
    "autoPdf": true,
    "filename": "Qiang Peng, Angew. Chem. Int. Ed., 2026, Synergistic Buried-Interface Reinforcement and Crystallization Modulation Enabled by 4-(Aminomethyl)benzenesulfonamide Acetate for Perovski",
    "source": "openalex"
+  },
+  {
+   "doi": "10.1002/anie.7231787",
+   "url": "https://doi.org/10.1002/anie.7231787",
+   "titleEn": "Breaking Scaling Relations by UV Photons for Efficient Ammonia Synthesis Under Mild Conditions",
+   "journal": "Angewandte Chemie International Edition",
+   "journalAbbr": "Angew. Chem. Int. Ed.",
+   "tier": 1,
+   "pubDate": "2026-12-28",
+   "year": "2026",
+   "authors": [
+    "Lunqiao Xiong",
+    "Zhiqiang Wang",
+    "Shengtao Chen",
+    "Jingyin Tian",
+    "Annika S. Tang",
+    "Jiangting Zhao",
+    "Ziying Qin",
+    "Tieou Wang",
+    "Binhang Yan",
+    "Junwang Tang"
+   ],
+   "corrAuthor": "Junwang Tang (추정)",
+   "corrConfirmed": false,
+   "abstract": "Ammonia synthesis by conventional thermal catalysis is fundamentally constrained by scaling relations that limit NH 3 yield. Here, UV photons are shown to be a convenient yet highly effective tool to overcome this limitation. Furthermore, the distinct yet complementary roles of phonons and photons have been demonstrated, where thermally excited phonons facilitate hydrogen dissociation and spillover, and photons (provided by irradiation) generate energetic polaron (electron and hole) pairs. Transient absorption spectroscopy reveals that photogenerated electrons interact with N 2 within picosecond timescales. More importantly UV photons function as scissors to cut off Ru-N bonds, promoting NH 3 desorption from metallic Ru sites and mitigating the reverse process. As such, the photon-phonon co-driven catalysis over Ru clusters supported on defect-rich CeO 2 achieves an order-of-magnitude enhancement in ammonia yield compared with thermal catalysis, with a remarkable mass-specific activity of 401.3 mmol/g Ru /h even in a H 2 lean environment (H 2 : N 2 = 1:3) at 350°C and 10 atm. Furthermore, the co-driven catalytic process operates effectively even at ambient pressure and maintains excellent stability over 100 h. Overall this photon- phonon co-driven catalysis breaks the scaling relations that inherently constrain conventional thermally (phonon)-driven catalysis and establishes a new pathway toward efficient and sustainable ammonia synthesis.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "유해물질 검출 센서",
+   "topicScores": {
+    "유해물질 검출 센서": 2
+   },
+   "queryTopics": [
+    "광가교 전반"
+   ],
+   "score": 2,
+   "autoPdf": true,
+   "filename": "Junwang Tang, Angew. Chem. Int. Ed., 2026, Breaking Scaling Relations by UV Photons for Efficient Ammonia Synthesis Under Mild Conditions",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1002/aenm.72010",
+   "url": "https://doi.org/10.1002/aenm.72010",
+   "titleEn": "Dual-Interface Stabilization by Molecular-Clamp Crosslinker Empowering Poly-DOL Electrolyte for High-Voltage Quasi-Solid-State Lithium Metal Batteries",
+   "journal": "Advanced Energy Materials",
+   "journalAbbr": "Adv. Energy Mater.",
+   "tier": 2,
+   "pubDate": "2026-12-22",
+   "year": "2026",
+   "authors": [
+    "Yipo Peng",
+    "Xuanyi Zhou",
+    "Yongle Zhu",
+    "Shuhao Zou",
+    "Conghui Zhang",
+    "Kai Wang",
+    "Sizheng Cheng",
+    "Jujun Yuan",
+    "Zhen Yang",
+    "Renzong Hu",
+    "Min Zhu",
+    "Jun Liu"
+   ],
+   "corrAuthor": "Jun Liu (추정)",
+   "corrConfirmed": false,
+   "abstract": "In situ polymerized poly(1,3-dioxolane) (PDOL)-based electrolytes have attracted considerable attention for quasi-solid-state lithium metal batteries due to their enhanced ionic conductivity and excellent interfacial contact. However, the practical application of this electrolyte is limited by interfacial reactivity, lithium dendrite growth, and stability. To address these issues, this work proposes a novel in situ polymerized ester-based crosslinked polyether electrolyte (DGEDC-PDOL). The addition of cross-linking agent makes the linear chain-like PDOL into a 3D network electrolyte, and its unique clamp-like ester functional group modulates the local ionic coordination and association environment, favoring a higher Li + transference number and more uniform lithium deposition to form a stable SEI. At the same time, DGEDC-PDOL also shows excellent performance at high voltage, achieving compatibility with a variety of high-voltage cathode materials. This dual-interface regulation strategy enables long-term stable Li + plating/stripping for over 2000 h, and the Li||LiNi 0.8 Co 0.1 Mn 0.1 O 2 (NCM811) cell utilizing DGEDC-PDOL achieves 92% capacity retention after 300 cycles at 0.5 C and 81% after 600 cycles at 1 C at cut-off voltage of 4.5 V. Stable cycling with LCO at elevated voltages is also demonstrated. This work provides a new strategy for designing electrolytes that can operate stably at high voltages over long-term cycling.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "광가교 전반",
+   "topicScores": {
+    "광가교 전반": 2
+   },
+   "queryTopics": [
+    "광가교 전반"
+   ],
+   "score": 2,
+   "autoPdf": true,
+   "filename": "Jun Liu, Adv. Energy Mater., 2026, Dual-Interface Stabilization by Molecular-Clamp Crosslinker Empowering Poly-DOL Electrolyte for High-Voltage Quasi-Solid-State Lithium Metal Batt",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1039/d6tc02789j",
+   "url": "https://doi.org/10.1039/d6tc02789j",
+   "titleEn": "Precursor ligand engineering enables nitrogen incorporation in ALD oxide semiconductors for defect and reliability control",
+   "journal": "Journal of Materials Chemistry C",
+   "journalAbbr": "J. Mater. Chem. C",
+   "tier": 3,
+   "pubDate": "2027-01-01",
+   "year": "2027",
+   "authors": [
+    "Taewon Hwang",
+    "Seong-Hwan Ryu",
+    "Gyeong Min Jeong",
+    "Ki-Cheol Song",
+    "Jaeseok Hur",
+    "Yongsuk Tak",
+    "Kwangmin Park",
+    "Jin-Seong Park"
+   ],
+   "corrAuthor": "Jin-Seong Park (추정)",
+   "corrConfirmed": false,
+   "abstract": "Engineered precursor ligands supply nitrogen to IGZO during ozone-based thermal ALD, suppressing defect-related subgap absorption and improving PBTS stability in IGZO FETs while maintaining practical channel mobility.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 2
+   },
+   "queryTopics": [
+    "광가교 리간드"
+   ],
+   "score": 2,
+   "autoPdf": false,
+   "filename": "Jin-Seong Park, J. Mater. Chem. C, 2027, Precursor ligand engineering enables nitrogen incorporation in ALD oxide semiconductors for defect and reliability control",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1039/d6tc03519a",
+   "url": "https://doi.org/10.1039/d6tc03519a",
+   "titleEn": "Direct micropatterning of color-tunable perovskite nanocrystals by imprinting towards white light emission and physical unclonable function based anti-counterfeiting labels",
+   "journal": "Journal of Materials Chemistry C",
+   "journalAbbr": "J. Mater. Chem. C",
+   "tier": 3,
+   "pubDate": "2027-01-01",
+   "year": "2027",
+   "authors": [
+    "Omkarnath Dogra",
+    "Latika Juneja",
+    "Sourav Mukherjee",
+    "Saikat Bhaumik"
+   ],
+   "corrAuthor": "Saikat Bhaumik (추정)",
+   "corrConfirmed": false,
+   "abstract": "Microimprinting of color-tunable PeNCs enables fluorescent patterns at the µm scale, demonstrating down-converted warm WLEDs. Silica coating around the PeNCs increases the stochastic nature of optical PUF-based anti-counterfeiting.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "CQD 리간드",
+   "topicScores": {
+    "CQD 리간드": 2
+   },
+   "queryTopics": [
+    "광가교 전반"
+   ],
+   "score": 2,
+   "autoPdf": false,
+   "filename": "Saikat Bhaumik, J. Mater. Chem. C, 2027, Direct micropatterning of color-tunable perovskite nanocrystals by imprinting towards white light emission and physical unclonable function",
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1021/acsami.6c18820",
+   "url": "https://doi.org/10.1021/acsami.6c18820",
+   "titleEn": "Beyond Traditional Sunscreen Filters: Biocompatible In2O3 Nanoparticles as Low-Photocatalytic UV Blockers",
+   "journal": "ACS Applied Materials & Interfaces",
+   "journalAbbr": "ACS Appl. Mater. Interfaces",
+   "tier": 3,
+   "pubDate": "2026-12-28",
+   "year": "2026",
+   "authors": [
+    "Sanchita Dewanjee",
+    "Rajib C. Das",
+    "Ronald Sluyter",
+    "Jung H. Kim",
+    "Konstantin Konstantinov"
+   ],
+   "corrAuthor": "Konstantin Konstantinov (추정)",
+   "corrConfirmed": false,
+   "abstract": "Ultraviolet (UV)-absorbing materials are essential components of sunscreen formulations, creating continued demand for inorganic UV filters that combine effective photoprotection with low photoinduced reactivity and favorable biological compatibility. This study presents a systematic investigation of indium oxide (In2O3) nanoparticles (NPs) as a potential inorganic UV-filtering material for sunscreen applications. In2O3 NPs were synthesized under air and reducing (5 vol % H2 in 95 vol % Ar) atmospheres and systematically evaluated against commercial silica-coated TiO2 as a sunscreen-relevant benchmark. Structural, morphological, optical, and surface properties were characterized, followed by assessment of sunscreen performance, photocatalytic activity, cell-free hydroxyl-radical (·OH) scavenging, cytotoxicity, and phototoxicity. Air-annealed In2O3 nanoparticles were incorporated at 5 wt % into sunscreen formulations with 16 wt % organic UV filters to evaluate their contribution to photoprotection. A formulation containing 16 wt % organic UV filters alone served as the baseline, while additional formulations containing In2O3 or silica-coated TiO2 alongside the organic UV filters were used for comparison. The resulting air-annealed In2O3-containing formulations exhibited strong broad-spectrum UV attenuation, achieving in vitro sun protection factor (SPF) values of 51-62 and critical wavelengths (λc) of 387.5-388.1 nm, comparable to silica-coated TiO2 (SPF 61; λc = 385.7 nm). Under outdoor solar exposure at a very high UV Index (UVI 8), formulations containing In2O3 annealed at 400 and 500 °C for 1.5 h in air remained below the reference minimum erythema dose (MED) threshold throughout the 2 h exposure period. Both air-annealed and reducing-atmosphere-treated In2O3 exhibited substantially lower photocatalytic activity (∼14% crystal-violet degradation) than silica-coated TiO2 (∼30%), while demonstrating moderate concentration-dependent ·OH suppression. In human HaCaT keratinocytes, In2O3 also showed favorable cytocompatibility. Phototoxicity screening using paired dark and UV-irradiated concentration-response assessments yielded a photo-irritation factor (PIF), a quantitative metric of phototoxic potential; values of 1.02-1.10 for air-annealed In2O3 and 1.85-2.01 for reduced In2O3 compared with 2.54 for silica-coated TiO2. Collectively, these findings identify air-annealed In2O3 as a promising emerging inorganic UV-filter material that combines strong photoprotection with comparatively low photoactivity and favorable keratinocyte compatibility.",
+   "pdfUrl": "",
+   "oaStatus": "",
+   "topic": "유해물질 검출 센서",
+   "topicScores": {
+    "유해물질 검출 센서": 1
+   },
+   "queryTopics": [
+    "광가교 전반"
+   ],
+   "score": 1,
+   "autoPdf": false,
+   "filename": "Konstantin Konstantinov, ACS Appl. Mater. Interfaces, 2026, Beyond Traditional Sunscreen Filters Biocompatible In2O3 Nanoparticles as Low-Photocatalytic UV Blockers",
+   "source": "crossref"
   }
  ],
  "others": [
@@ -493,6 +672,41 @@
    "journal": "International Journal of Material Science and Engineering",
    "pubDate": "2026-12-24",
    "topic": "광가교 전반"
+  },
+  {
+   "doi": "10.1039/d6nr03291e",
+   "titleEn": "Surface chemistry of Ag 8 SnS 6 @Zn nanocrystals, Z-type ligand binding mechanism and anti-solvent interactions",
+   "journal": "Nanoscale",
+   "pubDate": "2027-01-01",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1039/d6md01123c",
+   "titleEn": "From Photo-Crosslinking Capture to Targeted Covalent Inhibition: A Cascade DNA-Encoded Library Strategy for Pin1 Inhibitor Discovery",
+   "journal": "RSC Medicinal Chemistry",
+   "pubDate": "2027-01-01",
+   "topic": "광가교 전반"
+  },
+  {
+   "doi": "10.1039/d6cy00389c",
+   "titleEn": "Modulating the electronic structure of Cu( ii )-based coordination complexes via ligand engineering for photocatalytic CO 2 to CO conversion",
+   "journal": "Catalysis Science &amp; Technology",
+   "pubDate": "2027-01-01",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1039/d6nr02983c",
+   "titleEn": "Photooxidative C-C coupling of phenols using ZnSe quantum dots: a ligand-mediated stability-activity tradeoff",
+   "journal": "Nanoscale",
+   "pubDate": "2027-01-01",
+   "topic": "CQD 리간드"
+  },
+  {
+   "doi": "10.1039/d6sc07323a",
+   "titleEn": "Ligand Engineering of a BODIPY-Based Pt(II) Metallacycle Integrates High-Efficiency PTT and Type I PDT for Metastatic Cancer Therapy",
+   "journal": "Chemical Science",
+   "pubDate": "2027-01-01",
+   "topic": "CQD 리간드"
   }
  ],
  "note": "papers=설정 저널 소속 후보(관련도 사전 판정만 한 상태), others=설정 밖 저널(제목 일치만). 최종 선별·요약은 Claude 예약 작업이 합니다."
